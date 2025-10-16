@@ -1,3 +1,6 @@
+## Please click on the following link to see how the project is operated.:
+https://youtu.be/x-dIwwO30LU
+
 # AdaptiveLight Project
 
 A modern, responsive landing page for an adaptive automobile headlight system built with React, Vite, Tailwind CSS, and Framer Motion.
@@ -68,3 +71,4 @@ Preview production build:
 ```bash
 npm run preview
 ```
+
